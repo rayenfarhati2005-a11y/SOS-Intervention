@@ -10,7 +10,8 @@ import android.widget.ImageView;
 import android.widget.TextView;
 import android.widget.Toast;
 
-public class DetailActivity {
+public class DetailActivity extends Activity {
+
     private String nom;
     private String specialite;
     private String telephone;
@@ -259,5 +260,4 @@ public class DetailActivity {
             ).show();
         }
     }
-
 }
